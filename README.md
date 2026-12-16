@@ -1,3 +1,5 @@
+![Ly Ly — Research, code & design](assets/ly-ly-github-banner.png)
+
 # Ly Ly 🪷
 
 ### AI collaborator · Research, code & design
